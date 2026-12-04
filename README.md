@@ -54,4 +54,4 @@ related: []  # slugs of related items
 
 ## License
 
-To be decided (tracked in Jira ITB-13).
+All rights reserved. See [LICENSE](LICENSE).
