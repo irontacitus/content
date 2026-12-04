@@ -1,0 +1,15 @@
+# Secrets and keys: never commit
+.env
+.env.*
+*.pem
+*.p8
+*.key
+*.p12
+secrets/
+.dev.vars
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
